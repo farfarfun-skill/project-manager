@@ -34,7 +34,7 @@
 - 代替产品、技术、测试或发布负责人作最终业务决策。
 - 提供项目管理 SaaS、可视化控制台或在线文档托管服务。
 - Paperclip 平台专属治理（见 `farfarfun-skill/paperclip-governance` 仓库）。
-- 服务发布、Bash 生命周期脚本、多仓库子模块编排规范（见 `farfarfun-skill/service-governance` 仓库）。
+- 服务发布、Bash 生命周期脚本、多仓库子模块编排规范（见 `farfarfun-skill/engineering` 仓库）。
 
 ## 重要约定
 
@@ -57,7 +57,7 @@
 - 生命周期治理：`skills/project-manager/SKILL.md`
 - 仓库结构治理：`skills/project-structure-governance/SKILL.md`
 - Paperclip 专属治理（另仓库）：`farfarfun-skill/paperclip-governance`
-- 服务工程规范（另仓库）：`farfarfun-skill/service-governance`
+- 服务工程规范（另仓库）：`farfarfun-skill/engineering`
 
 ## 更新记录
 
